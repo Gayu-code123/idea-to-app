@@ -1,4 +1,5 @@
 import { Pressable, type PressableProps } from "react-native";
+import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
 
@@ -7,7 +8,7 @@ import { Text } from "./Text";
 interface ButtonProps extends PressableProps {
   // Use tinted for secondary actions, not outline.
   variant?: "default" | "tinted" | "ghost";
-  children: string;
+  children: ReactNode;
 }
 
 const baseStyles = "min-h-[44px] items-center justify-center rounded-control px-4 py-3";

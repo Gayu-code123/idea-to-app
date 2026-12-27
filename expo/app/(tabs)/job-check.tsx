@@ -51,7 +51,7 @@ export default function JobCheckScreen() {
 
         {result ? (
           <>
-            <SectionTitle>Skill match · {result.matchPercent}%</SectionTitle>
+            <SectionTitle>{`Skill match · ${result.matchPercent}%`}</SectionTitle>
             <Text className="text-[19px] font-semibold text-foreground">{result.title}</Text>
             <InfoLine className="mt-1">Based on {result.found.length} recognised skills and your saved ratings.</InfoLine>
             <View className="mt-4 divide-y divide-border">
