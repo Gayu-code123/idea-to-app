@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "Idea to App",
-    "slug": "p6bc53367fbab43a3a0aed27ab342a299",
+    "name": "Career GPS India",
+    "slug": "career-gps-india",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "scheme": "p6bc53367fbab43a3a0aed27ab342a299",
+    "scheme": "careergpsindia",
     "platforms": ["ios", "android", "web"],
     "ios": {
       "supportsTablet": false,
